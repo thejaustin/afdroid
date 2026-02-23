@@ -38,3 +38,7 @@ release.properties
 
 # Test output
 test-results/
+
+# Keep conversation logs
+!.claude/
+!.claude/logs/
