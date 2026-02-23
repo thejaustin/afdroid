@@ -1,0 +1,40 @@
+### Android ###
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Built application files
+/app/build/
+/build/
+
+# Local configuration
+local.properties
+
+# Gradle files
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+.gradletasknamecache
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+*.orig
+
+# Room schema (generated, keep if you want to track migrations)
+# app/schemas/
+
+# Keystore (NEVER commit)
+*.jks
+*.keystore
+release.properties
+
+# Test output
+test-results/
